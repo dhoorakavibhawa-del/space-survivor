@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Survivor - Galaxy Warrior</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="game">
+    <header class="top-header">
+      <div class="logo">🚀 GALAXY <span>WARRIOR</span></div>
+      <div class="subtitle">DEFEND THE UNIVERSE</div>
+    </header>
+
+    <section class="stats">
+      <div class="stat">
+        <span>⭐ SCORE</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="stat">
+        <span>❤️ LIVES</span>
+        <strong id="lives">3</strong>
+      </div>
+      <div class="stat">
+        <span>🏆 BEST</span>
+        <strong id="best">0</strong>
+      </div>
+    </section>
+
+    <section class="arena">
+      <canvas id="gameCanvas" width="900" height="560"></canvas>
+
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <div class="big-icon" id="overlayIcon">🚀</div>
+          <h1 id="overlayTitle">SPACE SURVIVOR</h1>
+          <p id="overlayText">
+            Aliens are invading the galaxy!<br>
+            Protect your spaceship and survive!
+          </p>
+          <button id="startButton">START MISSION ▶</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="instructions">
+      <div>⬅️ ➡️ <span>MOVE</span></div>
+      <div>SPACE <span>SHOOT</span></div>
+      <div>👾 <span>DESTROY ALIENS</span></div>
+    </section>
+
+    <section class="mobile-controls">
+      <button id="leftButton" aria-label="Move left">◀</button>
+      <button id="shootButton">🔥 SHOOT</button>
+      <button id="rightButton" aria-label="Move right">▶</button>
+    </section>
+
+    <footer>MADE FOR THE GALAXY ✨</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
